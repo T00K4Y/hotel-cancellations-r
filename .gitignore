@@ -1,0 +1,6 @@
+data/*.csv
+!vegas-gaming-tourism/data/*.csv
+*.db
+__pycache__/
+.venv/
+.Rhistory
